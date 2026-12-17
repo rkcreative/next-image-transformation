@@ -4,7 +4,8 @@
   "type": "module",
   "scripts": {
     "dev": "bun run --watch ./index.js",
-    "start": "bun run ./index.js"
+    "start": "bun run ./index.js",
+    "prepare": "git rev-parse --git-dir >/dev/null 2>&1 && git config core.hooksPath .githooks || true"
   },
   "devDependencies": {},
   "peerDependencies": {},
